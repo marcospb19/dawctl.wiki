@@ -16,3 +16,6 @@ sudo udevadm trigger
 ```
 
 If it does not work, it's probably because your user is not in the WHEEL group, which is unusual...
+
+
+TODO!("there is a installation script for this already.")
